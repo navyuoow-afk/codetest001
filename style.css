@@ -1,0 +1,167 @@
+:root {
+    --primary-color: #6366f1;
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --code-bg: #000000;
+    --accent: #10b981;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 24px;
+    background: linear-gradient(to right, #818cf8, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.description {
+    color: var(--text-muted);
+    margin-bottom: 32px;
+    line-height: 1.6;
+}
+
+.code-block {
+    background-color: var(--code-bg);
+    padding: 24px;
+    border-radius: 12px;
+    font-family: 'Fira Code', 'Courier New', Courier, monospace;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #e2e8f0;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    margin-bottom: 32px;
+    overflow-x: auto;
+}
+
+.code-line {
+    display: block;
+}
+
+.keyword {
+    color: #f472b6;
+}
+
+.variable {
+    color: #818cf8;
+}
+
+.number {
+    color: #fbbf24;
+}
+
+.operator {
+    color: #38bdf8;
+}
+
+.comment {
+    color: #64748b;
+    font-style: italic;
+}
+
+/* THE AI TRAP */
+/* This class hides the character while keeping it in the DOM and selectable/copyable */
+.ai-trap {
+    color: var(--code-bg) !important;
+    /* Matches code background */
+    font-size: 0px;
+    /* Optional: further reduces visual footprint */
+    width: 0px;
+    display: inline-block;
+    vertical-align: bottom;
+    opacity: 0.1;
+    /* Extremely faint, almost invisible but helps debug if needed, user requested "background color" */
+    user-select: text;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.input-section label {
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.input-group {
+    display: flex;
+    gap: 12px;
+}
+
+input[type="text"] {
+    flex: 1;
+    background: rgba(15, 23, 42, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 12px 16px;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+button {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+button:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+#feedback {
+    margin-top: 16px;
+    font-weight: 500;
+    height: 24px;
+}
+
+.correct {
+    color: var(--accent);
+}
+
+.incorrect {
+    color: #f87171;
+}

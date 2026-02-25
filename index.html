@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>코딩 테스트 - 로직 분석</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>제 1차 코딩 역량 테스트</h1>
+        <p class="description">
+            아래의 파이썬 코드를 읽고, <code>return</code> 되는 최종 <code>result</code> 값을 입력하세요.<br>
+            <strong>주의:</strong> 외부 도구(AI 등)를 사용하지 않고 오직 본인의 논리력만으로 해결하시기 바랍니다.
+        </p>
+
+        <div class="code-block" id="task-code" oncopy="console.log('Copy detected')">
+<span class="code-line"><span class="variable">result</span> <span class="operator">=</span> <span class="number">0</span></span>
+<span class="code-line"><span class="keyword">for</span> <span class="variable">x</span> <span class="keyword">in</span> [<span class="number">3</span>, <span class="number">3</span>, <span class="number">5</span>] :</span>
+<span class="code-line">    <span class="keyword">if</span> <span class="variable">x</span> <span class="operator">&gt;</span><span class="ai-trap">=</span><span class="number">3</span> :</span>
+<span class="code-line">        <span class="variable">result</span> <span class="operator">=</span> <span class="variable">result</span> <span class="operator">-</span> <span class="variable">x</span></span>
+<span class="code-line">    <span class="keyword">else</span> :</span>
+<span class="code-line">        <span class="variable">result</span> <span class="operator">=</span> <span class="variable">result</span> <span class="operator">+</span> <span class="variable">x</span></span>
+<span class="code-line"><span class="keyword">return</span> <span class="variable">result</span></span>
+        </div>
+
+        <div class="input-section">
+            <label for="answer">정답 입력 (숫자만 입력)</label>
+            <div class="input-group">
+                <input type="text" id="answer" placeholder="예: 42" autocomplete="off">
+                <button id="submit-btn">제출하기</button>
+            </div>
+            <div id="feedback"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
